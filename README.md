@@ -22,6 +22,8 @@ Arbeidshverdagen min består blant annet av brukeradministrasjon, tilgangsstyrin
 
 Før jeg begynte å jobbe med IT, jobbet jeg i mange år med salg, kunderådgivning og ledelse. Det er erfaring jeg har stor nytte av i jobben jeg gjør i dag.
 
+Kunstig intelligens har vært en del av min tekniske hverdag i flere år. Jeg bruker blant annet ChatGPT, Claude og Google Gemini i utviklingsarbeid, problemløsning og læring. Jeg har også erfaring med API-integrasjoner, utvikling av egne AI-baserte løsninger og lokal kjøring av språkmodeller.
+
 Teknologi er både jobb og hobby for meg. Jeg liker å utforske nye teknologier, bygge egne løsninger og forstå hvordan systemer fungerer, både hver for seg og sammen.
 
 > Det jeg liker aller best med IT-faget, er at man aldri blir ferdig utlært.
@@ -34,6 +36,7 @@ Teknologi er både jobb og hobby for meg. Jeg liker å utforske nye teknologier,
 - 🔐 **Systemadministrasjon:** Google Workspace, brukerkontoer, grupper og tilgangsstyring.
 - ☁️ **Skyteknologi:** GCP, Azure, AWS, Docker og VPS.
 - 💻 **Systemutvikling:** Next.js, TypeScript, Python og API-integrasjoner.
+- 🤖 **Kunstig intelligens:** Generativ AI, LLM-integrasjoner, lokale språkmodeller og AI-assistert utvikling.
 - ⚙️ **Digitalisering:** Automatisering, implementering og forbedring av arbeidsprosesser.
 - 🤝 **Ledelse og veiledning:** Teknisk prosjektledelse, kunderådgivning og faglig opplæring.
 
@@ -87,6 +90,18 @@ Et eget øvingsmiljø for å lære mer om systemadministrasjon og tilgangsstyrin
 - Fellesmapper og tilgangsrettigheter.
 - PowerShell og icacls.
 
+### AI-integrasjoner og lokale språkmodeller
+
+**Personlige utviklings- og læringsprosjekter**
+
+Utforsking av hvordan kunstig intelligens kan integreres i egne applikasjoner og brukes utenfor tradisjonelle chatbot-grensesnitt.
+
+- Integrasjon av språkmodeller gjennom API-er.
+- Utvikling av egne AI-baserte løsninger.
+- Lokal kjøring og testing av språkmodeller.
+- Tilpasning av instruksjoner, kontekst og modellrespons.
+- Utforsking av praktiske bruksområder for generativ AI.
+
 ### Portefølje — API-integrasjon
 
 **Personlig utviklingsprosjekt**
@@ -96,6 +111,30 @@ Min egen portefølje, utviklet med Next.js og TypeScript. Nettsiden brukes også
 Kontaktskjemaet er integrert med Resend via API, inkludert konfigurasjon av eget avsenderdomene.
 
 🌐 [andreastak.no](https://andreastak.no)
+
+---
+
+## 🤖 Kunstig intelligens & LLM
+
+Jeg har flere års praktisk erfaring med generativ AI og bruker teknologien aktivt i både utviklingsarbeid og egne prosjekter.
+
+For meg handler AI om mer enn å stille spørsmål til en chatbot. Jeg er interessert i hvordan språkmodeller kan integreres i eksisterende systemer, automatisere arbeidsoppgaver og bidra til å løse konkrete tekniske utfordringer.
+
+### Verktøy og erfaring
+
+- ChatGPT og OpenAI
+- Claude og Claude Code
+- Google Gemini
+- AI-assistert systemutvikling
+- Prompt engineering
+- Kontekststyring og strukturering av instruksjoner
+- API-integrasjoner med språkmodeller
+- Utvikling av AI-baserte applikasjoner
+- Lokal kjøring av språkmodeller
+- AI-assistert feilsøking og dokumentasjon
+- Bruk av AI i opplæring og faglig veiledning
+
+Jeg bruker AI som et verktøy i utviklingsprosessen, samtidig som jeg er opptatt av å forstå, teste og kvalitetssikre løsningene som utvikles.
 
 ---
 
@@ -131,6 +170,17 @@ Kontaktskjemaet er integrert med Resend via API, inkludert konfigurasjon av eget
 ![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github)
 
+### 🤖 AI & LLM
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-000?style=for-the-badge&logo=openai)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-000?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-000?style=for-the-badge&logo=claude)
+![Claude Code](https://img.shields.io/badge/Claude_Code-000?style=for-the-badge&logo=claude)
+![Gemini](https://img.shields.io/badge/Google_Gemini-000?style=for-the-badge&logo=googlegemini)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-000?style=for-the-badge)
+![Local AI](https://img.shields.io/badge/Local_AI-000?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-000?style=for-the-badge)
+
 ### 🎨 CMS & design
 
 ![Webflow](https://img.shields.io/badge/Webflow-000?style=for-the-badge&logo=webflow)
@@ -142,13 +192,15 @@ Kontaktskjemaet er integrert med Resend via API, inkludert konfigurasjon av eget
 
 ## 📚 Hva jeg lærer for tiden
 
-Jeg bruker mye av fritiden min på å videreutvikle kompetansen min innen IT-drift, systemadministrasjon og utvikling.
+Jeg bruker mye av fritiden min på å videreutvikle kompetansen min innen IT-drift, systemadministrasjon, kunstig intelligens og utvikling.
 
-- Microsoft Azure Fundamentals (AZ-900).
+- Microsoft Azure Fundamentals (AZ-900) – forbereder sertifiseringseksamen.
 - Active Directory og Group Policy.
 - PowerShell og automatisering.
 - Identitets- og tilgangsstyring (IAM).
 - Windows Server og Linux-servermiljøer.
+- AI-integrasjoner og automatisering av arbeidsprosesser.
+- Lokale språkmodeller og AI-baserte applikasjoner.
 
 ---
 
@@ -176,7 +228,7 @@ Jeg bruker mye av fritiden min på å videreutvikle kompetansen min innen IT-dri
 
 ## 🤝 Ta kontakt
 
-Jeg tar gjerne en prat om teknologi, utvikling, IT-drift eller spennende prosjekter.
+Jeg tar gjerne en prat om teknologi, utvikling, IT-drift, kunstig intelligens eller spennende prosjekter.
 
 🌐 **[andreastak.no](https://andreastak.no)**
 
