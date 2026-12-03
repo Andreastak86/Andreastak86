@@ -14,7 +14,7 @@
 
 ---
 
-## 🧠 Om meg
+## 👨‍💻 Om meg
 
 Jeg jobber med IT-drift, systemadministrasjon, digitalisering og systemutvikling gjennom JobLoop og Varegg Arena.
 
@@ -42,7 +42,7 @@ Teknologi er både jobb og hobby for meg. Jeg liker å utforske nye teknologier,
 
 ---
 
-## 🚀 Utvalgte prosjekter
+## 👉 Utvalgte prosjekter
 
 ### Varegg Arena — IT-drift og digitale løsninger
 
